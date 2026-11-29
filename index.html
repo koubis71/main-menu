@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Main Menu</title>
+
+<style>
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	min-height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-family: 'Segoe UI', sans-serif;
+	background: #080817;
+	color: white;
+	overflow: hidden;
+}
+
+body::before {
+	content: "";
+	position: fixed;
+	inset: -50%;
+	background:
+	radial-gradient(circle at 30% 40%, #7928ca66, transparent 40%),
+	radial-gradient(circle at 70% 60%, #ed36a555, transparent 40%);
+	animation: backgroundMove 10s infinite alternate;
+	z-index: -1;
+}
+
+@keyframes backgroundMove {
+	to { transform: translate(8%, -5%) rotate(15deg); }
+}
+
+.menu {
+	width: 90%;
+	max-width: 500px;
+	padding: 50px 30px;
+	text-align: center;
+	border-radius: 28px;
+	background: rgba(255,255,255,0.06);
+	border: 1px solid rgba(255,255,255,0.15);
+	backdrop-filter: blur(20px);
+	box-shadow: 0 0 60px #a855f733;
+	animation: appear 1s ease;
+}
+
+@keyframes appear {
+	from {
+		opacity: 0;
+		transform: translateY(30px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+h1 {
+	font-size: 45px;
+	margin-bottom: 12px;
+	background: linear-gradient(90deg, #ff73c8, #a78bfa);
+	-webkit-background-clip: text;
+	color: transparent;
+}
+
+.subtitle {
+	color: #c9b9e8;
+	margin-bottom: 40px;
+}
+
+.menu-button {
+	display: block;
+	text-decoration: none;
+	color: white;
+	padding: 17px;
+	margin: 18px 0;
+	border-radius: 15px;
+	font-size: 18px;
+	font-weight: bold;
+	background: linear-gradient(90deg, #853bd1, #d43b9c);
+	transition: 0.3s;
+	box-shadow: 0 0 15px #a855f733;
+}
+
+.menu-button:hover {
+	transform: scale(1.06);
+	box-shadow: 0 0 30px #d43b9c88;
+}
+
+footer {
+	margin-top: 35px;
+	color: #9285a8;
+	font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="menu">
+
+<h1>MAIN MENU</h1>
+
+<p class="subtitle">
+Welcome to my website.
+</p>
+
+<a class="menu-button"
+href="https://koubis71.github.io/koubis-website/">
+❤️ Koubis's Website
+</a>
+
+<footer>
+Made with ❤️
+</footer>
+
+</div>
+
+</body>
+</html>
